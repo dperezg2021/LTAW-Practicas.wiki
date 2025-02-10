@@ -9,47 +9,60 @@ Esta es la página principal de mi repositorio de prácticas LTAW. Aquí encontr
 
 1. [Acerca de mí](#acerca-de-mí)
 2. [Descripción técnica del equipo](#descripción-técnica-del-equipo)
-3. [Panel lateral índice](#panel-lateral-índice)
-4. [Enlaces importantes](#enlaces-importantes)
-5. [Licencia](#licencia)
+3. [Enlaces importantes](#enlaces-importantes)
+4. [Licencia](#licencia)
 
 ---
 
 ## Acerca de mí
 
-Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. En esta wiki, compartiré el proceso de mis prácticas y los avances de los proyectos. Si quieres conocer más sobre mí, puedes seguirme en mis redes sociales:
+Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. Al mismo tiempo, estudio matemáticas, centrándome en cálculo infinitesimal, y me desempeño como profesor auxiliar para la ESO y Bachillerato, impulsado por mi pasión por la enseñanza. En esta wiki, compartiré el progreso de mis prácticas y los avances de mis proyectos. También dejo un enlace con ejercicios de matemáticas y exámenes para practicar. Si quieres saber más sobre mí, puedes seguirme en mis redes sociales:
 
 
 - [GitHub](https://github.com/dperezg2021)
 - [Instagram](https://www.instagram.com/_.danipg/)
 
+### APTITUDES
+* Comuniación clara y efectiva
+* Técnicas de enseñanza
+* Capacidad de motivación
+* Cumplimiento de objetivos
+
+### Idiomas
+* **ESPAÑOL** : Idioma nativo
+* **INGLÉS** : C1
+* **FRANCÉS** : B2
 ---
 
 ## Descripción técnica del equipo
 
-A continuación se detalla el equipo que utilizo para la realización de las prácticas:
+A continuación se detallan los equipos que utilizo para la realización de las prácticas:
+* _HP zbook power g11_
 
 | Componente        | Descripción                          |
 |-------------------|--------------------------------------|
-| **Procesador**     | Intel Core i7 10ª generación         |
-| **Memoria RAM**    | 16 GB DDR4                           |
+| **Procesador**     | Intel(R) Core(TM) i9-9880H         |
+| **Memoria RAM**    | 64 GB                            |
 | **Almacenamiento** | SSD 512 GB                           |
-| **Sistema Operativo** | Ubuntu 20.04 LTS                   |
-| **Periféricos**    | Monitor 24" | Teclado mecánico | Ratón inalámbrico |
-| **Software Principal** | Docker, Visual Studio Code, Git |
+| **Sistema Operativo** | Windows 11 PRO                   |
+| **Periféricos**    | Monitor Serie 7 HP 727pu de 27"| Ratón inalámbrico |
+| **Software Principal** | Visual Studio Code, Git, LaTeX |
+
+* _Dell Inc. OptiPlex 7050_
+
+| Componente        | Descripción                          |
+|-------------------|--------------------------------------|
+| **Procesador**     | Intel® Core i5-7500         |
+| **Memoria RAM**    | 8 GB                            |
+| **Almacenamiento** | 256 GB                           |
+| **Sistema Operativo** | Ubuntu 24                 |
+| **Periféricos**    | Monitor Serie 7 HP 727pu de 27"| Ratón HP|
+| **Software Principal** | Visual Studio Code, Git, Python|
+
 
 ### Sistema Operativo
 
-Estoy trabajando con **Ubuntu 20.04 LTS** debido a su estabilidad y compatibilidad con las herramientas que necesito para las prácticas.
-
----
-
-## Panel lateral índice
-
-A continuación, iré añadiendo enlaces a las documentaciones correspondientes a cada práctica:
-
-- [Práctica 1: Introducción al Docker](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/Práctica1.md)
-- [Práctica 2: Configuración del entorno de desarrollo](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/Práctica2.md)
+Estoy trabajando con **Windows 11 pro** y **Ubuntu 24** debido a su estabilidad y compatibilidad con las herramientas que necesito para las prácticas.
 
 ---
 
