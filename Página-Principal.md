@@ -2,6 +2,7 @@ Welcome to the LTAW-Practicas wiki!
 Lo primero de todo **buenas tardes**
 
 ![](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/Logo-urjc.png)
+![](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/LOGO2.png)
 
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
     Portada o cabecera general (para saber en qué lugar de la wiki estamos)
