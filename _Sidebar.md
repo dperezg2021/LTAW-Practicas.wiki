@@ -1,4 +1,4 @@
-
+https://github.com/dperezg2021/LTAW-Practicas/wiki
 ## Documentación
 
 · Práctica 1
