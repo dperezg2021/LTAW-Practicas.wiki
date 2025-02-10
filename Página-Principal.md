@@ -77,8 +77,8 @@ Aquí puedes encontrar algunos recursos adicionales que considero relevantes:
 
 ## Licencia
 
-La documentación contenida en este repositorio está bajo la **Licencia Creative Commons BY-SA 4.0**. Puedes compartir y modificar el contenido siempre y cuando se atribuya adecuadamente y se mantenga la misma licencia.
-
+![La documentación contenida en este repositorio está bajo la **Licencia Creative Commons BY-SA 4.0**. Puedes compartir y modificar el contenido siempre y cuando se atribuya adecuadamente y se mantenga la misma licencia.
+](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/Logo-cc-by-sa.svg)
 ---
 
 ¡Gracias por visitar mi wiki de LTAW-Practicas!
