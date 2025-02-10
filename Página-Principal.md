@@ -1,7 +1,7 @@
 # Bienvenido a la Wiki de LTAW-Practicas
 Lo primero de todo **buenas tardes** :)
 
-![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/URJC_logo.svg.png)
+![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/URJC-Emblem.png)
 ![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/LOGO2.png)
 
 
