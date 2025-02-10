@@ -1,13 +1,9 @@
 # Bienvenido a la Wiki de LTAW-Practicas
 Lo primero de todo **buenas tardes** :)
 
-![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/URJC-Emblem.png)
-![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/LOGO2.png)
+![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/PORTADA2.png)
 
-
-
-
-¡Hola! Esta es la página principal de mi repositorio de prácticas LTAW. Aquí encontrarás información sobre mis prácticas, el equipo que estoy usando y otros recursos útiles.
+Esta es la página principal de mi repositorio de prácticas LTAW. Aquí encontrarás información sobre mis prácticas, el equipo que estoy usando y otros recursos útiles.
 
 ## Índice de Contenidos
 
@@ -21,10 +17,11 @@ Lo primero de todo **buenas tardes** :)
 
 ## Acerca de mí
 
-Soy [Tu Nombre], estudiante de la Universidad XYZ, actualmente en prácticas dentro del marco del curso LTAW. En esta wiki, compartiré el proceso de mis prácticas y los avances en el proyecto. Si quieres conocer más sobre mí, puedes seguirme en mis redes sociales:
+Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. En esta wiki, compartiré el proceso de mis prácticas y los avances de los proyectos. Si quieres conocer más sobre mí, puedes seguirme en mis redes sociales:
 
-- [LinkedIn](https://www.linkedin.com/in/tuperfil)
-- [GitHub](https://github.com/tuperfil)
+
+- [GitHub](https://github.com/dperezg2021)
+- [Instagram](https://www.instagram.com/_.danipg/)
 
 ---
 
