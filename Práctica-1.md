@@ -9,7 +9,10 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
 - **`MEDIA/`**: Directorio que contiene las imágenes de los productos y el logo.
 - **`server.js`**: Archivo principal del servidor Node.js.
 - **`404.html`**: Página de error personalizada para rutas no encontradas.
-- **`ProductoN.html`** : Página del producto N $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
+- **`ProductoN.html`** : Página del producto N, 
+
+$$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$ 
+
 
 ## Tecnologías Utilizadas
 - **Front-end**:
@@ -19,7 +22,7 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
   - Node.js
   - Módulos nativos de Node.js (`http`, `fs`, `path`)
 
-#Manual de Usuario
+# Manual de Usuario
 1. **Requisitos**:
    - Node.js instalado en el sistema.
    - Navegador web moderno.
@@ -32,6 +35,40 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
      node server.js
      ```
    - Abre un navegador y visita `http://localhost:8001` para acceder a la tienda.
+   -Al ingresar a la tienda, se podrá visualizar una selección de productos disponibles:
+- **El Madrileño - C. Tangana**
+- **A New Star (1993) - Rels B**
+- **La Espalda del Sol - Diego 900**
+- **Magua con Miel - Choclock**
+- **Moonlight 992 - Cruz Cafuné**
+- **SAYONARA - Álvaro Díaz**
+- **RR - Rosalía, Rauw Alejandro**
+- ** Bodhiria - Judeline**
+- **Life Signs Vol.3 - Dusky**
+
+
+Para ver más detalles sobre un vinilo en particular, se debe hacer clic sobre su imagen o su título. Esto redirigirá a la página del producto seleccionado.
+
+## Dentro de la Página de un Producto
+
+En la página de cada producto, el usuario podrá:
+
+- Ver la portada del vinilo en un tamaño ampliado.
+- Leer la descripción del álbum y detalles como el artista y el precio.
+- Consultar el listado de canciones (tracklist) del disco.
+- Regresar a la página principal presionando el botón "Inicio".
+
+## Características Adicionales
+
+- **Navegación Fácil:** La tienda cuenta con una interfaz intuitiva para que los usuarios puedan desplazarse fácilmente entre productos y volver a la página principal.
+- **Enlace a Spotify:** Desde la página de cada producto, se incluye un enlace directo al perfil del artista en Spotify para escuchar su música.
+- **Compatibilidad Total:** La tienda es accesible desde distintos dispositivos, tanto ordenadores como móviles y tablets.
+
+## Notas
+
+Si se intenta acceder a un recurso inexistente, el sistema mostrará una página de error indicando que el archivo solicitado no está disponible.
+
+
 
 ## Funcionalidades del Servidor
 - **Servidor HTTP**: Maneja solicitudes y respuestas HTTP.
