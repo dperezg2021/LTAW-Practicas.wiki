@@ -16,6 +16,8 @@ Esta es la página principal de mi repositorio de prácticas LTAW. Aquí encontr
 
 ## Acerca de mí
 
+## Acerca de mí
+
 Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. Al mismo tiempo, estudio matemáticas, centrándome en cálculo infinitesimal, y me desempeño como profesor auxiliar para la ESO y Bachillerato, impulsado por mi pasión por la enseñanza. En esta wiki, compartiré el progreso de mis prácticas y los avances de mis proyectos. También dejo un enlace con ejercicios de matemáticas y exámenes para practicar. Si quieres saber más sobre mí, puedes seguirme en mis redes sociales:
 
 - [PDFs4Math](https://dperezg2021.github.io/PDFs4Math/)
@@ -23,23 +25,27 @@ Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. Al mismo tiempo
 - [Instagram](https://www.instagram.com/_.danipg/)
 
 ### APTITUDES
-* Comuniación clara y efectiva
+* Comunicación clara y efectiva
 * Técnicas de enseñanza
 * Capacidad de motivación
 * Cumplimiento de objetivos
 
-### Idiomas y Habilidades Técnicas
+### Idiomas
+* **ESPAÑOL** : Idioma nativo
+* **INGLÉS** : C1
+* **FRANCÉS** : B2
 
-| **Idiomas**         | **Skills (Habilidades Técnicas)** |
-|---------------------|-----------------------------------|
-| **ESPAÑOL** : Nativo | **Python** 🐍                     |
-| **INGLÉS** : C1     | **JavaScript** 📜                 |
-| **FRANCÉS** : B2    | **HTML/CSS** 🎨                   |
-|                     | **LaTeX** 📄                      |
-|                     | **R** 📊                          |
-|                     | **Matlab** 🔢                     |
-|                     | **Git** 🐙                        |
-|                     | **Markdown** 📝                   |
+### Skills (Habilidades Técnicas)
+Aquí tienes una lista de los lenguajes de programación y herramientas que manejo:
+
+- **Python** 🐍
+- **JavaScript** 📜
+- **HTML/CSS** 🎨
+- **LaTeX** 📄
+- **R** 📊
+- **Matlab** 🔢
+- **Git** 🐙
+- **Markdown** 📝
 ---
 
 ## Descripción técnica del equipo
