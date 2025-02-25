@@ -1,5 +1,5 @@
 https://github.com/dperezg2021/LTAW-Practicas/wiki
-## Documentación
+## Prácticas
 
 * Práctica 1
 * Práctica 2
