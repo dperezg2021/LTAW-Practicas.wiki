@@ -1,3 +1,14 @@
+# Práctica 1
+![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/PORTADA2.png)
+
+Esta es la documentación técnica y manual de usuario de mi práctica 1.
+
+## Índice de Contenidos
+
+1. [Documentación Técnica](#Documentación-Técnica)
+2. [Manual de Usuario](#Manual-de-Usuario)
+3. [Mejoras Implementadas](#Mejoras-Implementadas)
+4. [Autor](#Autor)
 # Documentación Técnica
 
 ## Descripción del Proyecto
@@ -89,4 +100,7 @@ Si se intenta acceder a un recurso inexistente, el sistema mostrará una página
 4. **9 Productos Agregados**: Se han añadido 9 productos al catálogo, con imágenes, descripciones y precios para mejorar la oferta disponible a los usuarios.
 
 5. **Cesta de Compra**: Se ha incorporado una funcionalidad de cesta de compra, permitiendo a los usuarios agregar productos y proceder al pago de manera sencilla.
+
+# Autor 
+Daniel Pérez 
 
