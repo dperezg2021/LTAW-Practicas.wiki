@@ -33,4 +33,17 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
      ```
    - Abre un navegador y visita `http://localhost:8001` para acceder a la tienda.
 
-3. **Estructura de Archivos**:
+## Funcionalidades del Servidor
+- **Servidor HTTP**: Maneja solicitudes y respuestas HTTP.
+- **Servicio de Archivos Estáticos**: Sirve archivos HTML, CSS, imágenes y otros recursos.
+- **Manejo de Errores 404**: Si un archivo no existe, se sirve una página de error personalizada (`404.html`).
+- **Listado de Archivos**: Accediendo a la ruta `/ls`, se muestra un listado de los archivos en el directorio público.
+
+## Mejoras Implementadas
+1. **Página de Error 404 Personalizada**: Se ha añadido una página de error 404 personalizada para mejorar la experiencia del usuario.
+2. **Listado Dinámico de Archivos**: La ruta `/ls` muestra un listado dinámico de los archivos en el directorio público, útil para debugging.
+
+---
+
+## Conclusión
+Este proyecto es una implementación básica pero funcional de una tienda online de vinilos. El servidor Node.js maneja las solicitudes y sirve los archivos estáticos, mientras que el front-end proporciona una interfaz intuitiva para los usuarios. Las mejoras implementadas, como la página de error 404 y el listado de archivos, añaden valor al proyecto y facilitan su mantenimiento y depuración.
