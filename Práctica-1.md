@@ -65,6 +65,7 @@ $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
        - RR - Rosalía, Rauw Alejandro
        - Bodhiria - Judeline
        - Life Signs Vol.3 - Dusky
+
 ![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/P1.png)
 
       Para ver más detalles sobre un vinilo en particular, se debe hacer clic sobre su imagen o en "Ver más". Esto redirigirá a la página del producto seleccionado.
