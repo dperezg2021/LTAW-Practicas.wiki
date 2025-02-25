@@ -90,9 +90,3 @@ Si se intenta acceder a un recurso inexistente, el sistema mostrará una página
 
 5. **Cesta de Compra**: Se ha incorporado una funcionalidad de cesta de compra, permitiendo a los usuarios agregar productos y proceder al pago de manera sencilla.
 
-
-
----
-
-# Conclusión
-Este proyecto es una implementación básica pero funcional de una tienda online de vinilos. El servidor Node.js maneja las solicitudes y sirve los archivos estáticos, mientras que el front-end proporciona una interfaz intuitiva para los usuarios. Las mejoras implementadas, como la página de error 404 y el listado de archivos, añaden valor al proyecto y facilitan su mantenimiento y depuración.
