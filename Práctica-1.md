@@ -7,7 +7,8 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
 - **`index.html`**: Página principal de la tienda, que muestra los productos disponibles.
 - **`style.css`**: Archivo CSS para estilizar la interfaz de usuario.
 - **`MEDIA/`**: Directorio que contiene las imágenes de los productos y el logo.
-- **`server.js`**: Archivo principal del servidor Node.js.
+- **`tienda.js`**: Archivo principal del servidor Node.js.
+- **`carrito.js`**: Archivo js para el botón del carrito.
 - **`404.html`**: Página de error personalizada para rutas no encontradas.
 - **`ProductoN.html`** : Página del producto N, 
 
@@ -32,31 +33,32 @@ $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
    - Abre una terminal en el directorio del proyecto.
    - Ejecuta el siguiente comando para iniciar el servidor:
      ```bash
-     node server.js
+     node tienda.js
      ```
    - Abre un navegador y visita `http://localhost:8001` para acceder a la tienda.
-   -Al ingresar a la tienda, se podrá visualizar una selección de productos disponibles:
-- **El Madrileño - C. Tangana**
-- **A New Star (1993) - Rels B**
-- **La Espalda del Sol - Diego 900**
-- **Magua con Miel - Choclock**
-- **Moonlight 992 - Cruz Cafuné**
-- **SAYONARA - Álvaro Díaz**
-- **RR - Rosalía, Rauw Alejandro**
-- ** Bodhiria - Judeline**
-- **Life Signs Vol.3 - Dusky**
+   - Al ingresar a la tienda, se podrá visualizar una selección de productos disponibles:
 
+       - El Madrileño - C. Tangana
+       - A New Star (1993) - Rels B
+       - La Espalda del Sol - Diego 900
+       - Magua con Miel - Choclock
+       - Moonlight 992 - Cruz Cafuné
+       - SAYONARA - Álvaro Díaz
+       - RR - Rosalía, Rauw Alejandro
+       - Bodhiria - Judeline
+       - Life Signs Vol.3 - Dusky
 
-Para ver más detalles sobre un vinilo en particular, se debe hacer clic sobre su imagen o su título. Esto redirigirá a la página del producto seleccionado.
+      Para ver más detalles sobre un vinilo en particular, se debe hacer clic sobre su imagen o en "Ver más". Esto redirigirá a la página del producto seleccionado.
 
-## Dentro de la Página de un Producto
+   - Dentro de la Página de un Producto:
 
-En la página de cada producto, el usuario podrá:
+      En la página de cada producto, el usuario podrá:
 
-- Ver la portada del vinilo en un tamaño ampliado.
-- Leer la descripción del álbum y detalles como el artista y el precio.
-- Consultar el listado de canciones (tracklist) del disco.
-- Regresar a la página principal presionando el botón "Inicio".
+      - Ver la portada del vinilo en un tamaño ampliado.
+      - Leer la descripción del álbum y detalles como el artista y el precio.
+      - Consultar el listado de canciones (tracklist) del disco.
+      - Añadir simbólicamente al carrito (cesta no funcional, meramente decorativa).
+      - Regresar a la página principal presionando el botón "Inicio" o el logo de la página.
 
 ## Características Adicionales
 
