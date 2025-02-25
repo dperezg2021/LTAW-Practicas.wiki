@@ -99,7 +99,7 @@ Si se intenta acceder a un recurso inexistente, el sistema mostrará una página
 
 4. **9 Productos Agregados**: Se han añadido 9 productos al catálogo, con imágenes, descripciones y precios para mejorar la oferta disponible a los usuarios.
 
-5. **Cesta de Compra**: Se ha incorporado una funcionalidad de cesta de compra, permitiendo a los usuarios agregar productos y proceder al pago de manera sencilla.
+5. **Cesta de Compra**: Se ha incorporado una página de cesta de la compra sin funcionalidad.
 
 # Autor 
 Daniel Pérez 
