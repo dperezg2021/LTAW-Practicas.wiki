@@ -39,7 +39,6 @@ Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. Al mismo tiempo
 - **JavaScript** 📜
 - **HTML/CSS** 🎨
 - **LaTeX** 📄
-- **R** 📊
 - **Matlab** 🔢
 - **Git** 🐙
 - **Markdown** 📝
