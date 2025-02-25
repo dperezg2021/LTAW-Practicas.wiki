@@ -28,10 +28,18 @@ Soy Daniel Pérez, estudiante de la Universidad Rey Juan Carlos. Al mismo tiempo
 * Capacidad de motivación
 * Cumplimiento de objetivos
 
-### Idiomas
-* **ESPAÑOL** : Idioma nativo
-* **INGLÉS** : C1
-* **FRANCÉS** : B2
+### Idiomas y Habilidades Técnicas
+
+| **Idiomas**         | **Skills (Habilidades Técnicas)** |
+|---------------------|-----------------------------------|
+| **ESPAÑOL** : Nativo | **Python** 🐍                     |
+| **INGLÉS** : C1     | **JavaScript** 📜                 |
+| **FRANCÉS** : B2    | **HTML/CSS** 🎨                   |
+|                     | **LaTeX** 📄                      |
+|                     | **R** 📊                          |
+|                     | **Matlab** 🔢                     |
+|                     | **Git** 🐙                        |
+|                     | **Markdown** 📝                   |
 ---
 
 ## Descripción técnica del equipo
