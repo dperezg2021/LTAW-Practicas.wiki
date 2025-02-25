@@ -23,6 +23,13 @@ $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
   - Node.js
   - Módulos nativos de Node.js (`http`, `fs`, `path`)
 
+## Funcionalidades del Servidor
+- **Servidor HTTP**: Maneja solicitudes y respuestas HTTP.
+- **Servicio de Archivos Estáticos**: Sirve archivos HTML, CSS, imágenes y otros recursos.
+- **Manejo de Errores 404**: Si un archivo no existe, se sirve una página de error personalizada (`404.html`).
+- **Listado de Archivos**: Accediendo a la ruta `/ls`, se muestra un listado de los archivos en el directorio público.
+
+
 # Manual de Usuario
 1. **Requisitos**:
    - Node.js instalado en el sistema.
@@ -36,7 +43,7 @@ $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
      node tienda.js
      ```
    - Abre un navegador y visita `http://localhost:8001` para acceder a la tienda.
-   - Al ingresar a la tienda, se podrá visualizar una selección de productos disponibles:
+   - Al ingresar a la tienda, se podrá acceder a la página de la cesta donde únicamente se puede volver a la tienda (es una cesta sin utilidad, meramente decorativa) y a su vez, visualizar una selección de productos disponibles:
 
        - El Madrileño - C. Tangana
        - A New Star (1993) - Rels B
@@ -71,16 +78,19 @@ $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 $$
 Si se intenta acceder a un recurso inexistente, el sistema mostrará una página de error indicando que el archivo solicitado no está disponible.
 
 
-
-## Funcionalidades del Servidor
-- **Servidor HTTP**: Maneja solicitudes y respuestas HTTP.
-- **Servicio de Archivos Estáticos**: Sirve archivos HTML, CSS, imágenes y otros recursos.
-- **Manejo de Errores 404**: Si un archivo no existe, se sirve una página de error personalizada (`404.html`).
-- **Listado de Archivos**: Accediendo a la ruta `/ls`, se muestra un listado de los archivos en el directorio público.
-
 # Mejoras Implementadas
-1. **Página de Error 404 Personalizada**: Se ha añadido una página de error 404 personalizada para mejorar la experiencia del usuario.
-2. **Listado Dinámico de Archivos**: La ruta `/ls` muestra un listado dinámico de los archivos en el directorio público, útil para debugging.
+
+1. **Página de Error 404 Personalizada**: Se ha añadido una página de error 404 personalizada para mejorar la experiencia del usuario, con un diseño amigable y enlaces de navegación que ayudan a redirigir al usuario a otras secciones de la página.
+
+2. **Listado Dinámico de Archivos**: La ruta `/ls` ahora muestra un listado dinámico de los archivos en el directorio público, lo cual es útil para debugging y monitoreo del sistema.
+
+3. **Favicon Implementado**: Se ha añadido un favicon para personalizar la pestaña del navegador, mejorando la identidad visual del sitio.
+
+4. **9 Productos Agregados**: Se han añadido 9 productos al catálogo, con imágenes, descripciones y precios para mejorar la oferta disponible a los usuarios.
+
+5. **Cesta de Compra**: Se ha incorporado una funcionalidad de cesta de compra, permitiendo a los usuarios agregar productos y proceder al pago de manera sencilla.
+
+
 
 ---
 
