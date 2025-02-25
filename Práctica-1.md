@@ -9,8 +9,7 @@ Este proyecto es una tienda online de vinilos que consta de un servidor web (bac
 - **`MEDIA/`**: Directorio que contiene las imágenes de los productos y el logo.
 - **`server.js`**: Archivo principal del servidor Node.js.
 - **`404.html`**: Página de error personalizada para rutas no encontradas.
-- **`ProductoN.html`** : Página del producto N \( N \in \mathbb{Z}, \quad 1 \leq N \leq 9 \) esto \( N \in [1,9] \cap \mathbb{Z} \)
-
+- **`ProductoN.html`** : Página del producto N $$ N \in \mathbb{Z}, \quad 1 \leq N \leq 9 \) esto \( N \in [1,9] \cap \mathbb{Z} $$
 
 ## Tecnologías Utilizadas
 - **Front-end**:
