@@ -1,1 +1,1 @@
-Mejoras contrasña login
+Mejoras contraseña login, vaciar carrito, añadir productos
