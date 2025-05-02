@@ -129,8 +129,7 @@ Escribe estos comandos en el chat para activar funciones especiales:
 
 1. **Sistema de Comandos Ampliado**:
    - Nuevos comandos interactivos:
-     - `/help` - Muestra todos los comandos disponibles
-     - `/list` - Muestra usuarios conectados
+     - `/happy` - Muestra mensaje de celebración  
      - `/gato` - Envía un emoji aleatorio de gato
      - `/dado` - Lanza un dado virtual
      - `/fiesta` - Animación especial
