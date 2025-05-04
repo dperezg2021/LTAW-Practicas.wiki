@@ -136,7 +136,7 @@ Escribe estos comandos en el chat para activar funciones especiales:
      - `/amor` - Muestra porcentaje aleatorio de amor
 
 2. **Indicador de Usuarios Activos**:
-   - Contador en tiempo real de usuarios conectados
+   - Contador en tiempo real de usuarios conectados y sus nicknames
    - Visualización en la interfaz (ej: "👥 5 usuarios activos")
 
 3. **Sistema de Nicknames**:
@@ -148,5 +148,7 @@ Escribe estos comandos en el chat para activar funciones especiales:
    - Indicador visual cuando un usuario está escribiendo
    - Muestra "[nickname] está escribiendo..."
    - Timeout automático después de 3 segundos
+5. **Nickname en los mensajes**:
+   - Identificación de los mensajes enviados.
 # Autor 
 Daniel Pérez 
