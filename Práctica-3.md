@@ -148,7 +148,11 @@ Escribe estos comandos en el chat para activar funciones especiales:
    - Indicador visual cuando un usuario está escribiendo
    - Muestra "[nickname] está escribiendo..."
    - Timeout automático después de 3 segundos
+
 5. **Nickname en los mensajes**:
-   - Identificación de los mensajes enviados.
+   - Identificación de los mensajes enviados
+
+6. **Favicon**:
+   - Se ha añadido un favicon al chat web
 # Autor 
 Daniel Pérez 
