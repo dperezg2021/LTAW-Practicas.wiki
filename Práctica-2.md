@@ -78,7 +78,7 @@ Esta segunda versión del proyecto evoluciona la tienda online de vinilos origin
 
 2. **Persistencia de Datos**:
    - El carrito y las sesiones se mantienen durante la navegación
-   - Uso de localStorage para una experiencia más fluida
+   - Uso de cookies para una experiencia más fluida
 
 3. **Manejo de Errores**:
    - `404.html`: Página de error mejorada
