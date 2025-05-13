@@ -20,21 +20,21 @@ Este proyecto es un sistema de chat en tiempo real que permite la comunicación 
 
 ### Estructura del Proyecto
 
-📂 **Raíz del proyecto**
-├── 📂 public/
-│ ├── 🖼️ chat.ico → Favicon de la página
-│ ├── 🔊 error.mp3 → Sonido para errores
-│ ├── 🖼️ fondorec.jpeg → Imagen de fondo
-│ ├── 📄 index.html → Página principal
-│ ├── 🔊 message.mp3 → Sonido para mensajes
-│ ├── 🔊 notification.mp3 → Sonido para notificaciones
-│ ├── 🔊 party.mp3 → Sonido para eventos
-│ └── 📄 styles.css → Estilos CSS
-│
-├── 📄 package-lock.json → Lockfile de npm
-├── 📄 package.json → Configuración de Node.js
-├── 📄 README.md → Documentación del proyecto
-└── 📄 server.js → Servidor backend en Node.js
+📂 **Raíz del proyecto**  
+├── 📂 `public/`  
+│   ├── 🖼️ `chat.ico` → Favicon de la página  
+│   ├── 🔊 `error.mp3` → Sonido para errores  
+│   ├── 🖼️ `fondorec.jpeg` → Imagen de fondo  
+│   ├── 📄 `index.html` → Página principal  
+│   ├── 🔊 `message.mp3` → Sonido para mensajes  
+│   ├── 🔊 `notification.mp3` → Sonido para notificaciones  
+│   ├── 🔊 `party.mp3` → Sonido para eventos  
+│   └── 📄 `styles.css` → Estilos CSS  
+│  
+├── 📄 `package-lock.json` → Lockfile de npm  
+├── 📄 `package.json` → Configuración de Node.js  
+├── 📄 `README.md` → Documentación del proyecto  
+└── 📄 `server.js` → Servidor backend en Node.js
 
 
 **Front-end:**
