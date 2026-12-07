@@ -1,124 +1,97 @@
-# Práctica 2
-![Imagen](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/PORTADA2.png)
+# Práctica 2 — Vinyl Vibes (Tienda Online de Vinilos)
 
-Esta es la documentación técnica y manual de usuario de mi práctica 2.
+![Portada del Proyecto](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/PORTADA2.png)
+
+Documentación técnica y manual de usuario de la segunda versión de la tienda online de vinilos.
 
 ## Índice de Contenidos
 
-1. [Documentación Técnica](#Documentación-Técnica)
-2. [Manual de Usuario](#Manual-de-Usuario)
-3. [Mejoras Implementadas](#Mejoras-Implementadas)
-4. [Autor](#Autor)
+1. [Documentación Técnica](#documentación-técnica)
+2. [Manual de Usuario](#manual-de-usuario)
+3. [Mejoras Implementadas](#mejoras-implementadas)
+4. [Autor](#autor)
+
+---
+
 # Documentación Técnica
 
 ## Descripción del Proyecto
 
-Esta segunda versión del proyecto evoluciona la tienda online de vinilos original, transformándola de una aplicación estática a una dinámica con funcionalidades avanzadas. La nueva implementación incluye autenticación de usuarios, gestión de carrito de compras, búsqueda de productos y generación dinámica de contenido.
+Esta segunda versión evoluciona la tienda online de vinilos original, transformándola de una web estática a una aplicación dinámica cliente-servidor. La arquitectura actual incorpora autenticación mediante API REST, unificación del estado de sesión y carrito mediante `localStorage`, búsqueda en tiempo real y renderizado dinámico de fichas de producto.
 
-## Novedades Principales
+## Arquitectura y Módulos Principales
 
-### 1. Autenticación de Usuarios
+### 1. Gestión Centralizada del Estado (`storage.js`)
+- Módulo compartido (`StoreState`) encargado de unificar la persistencia de datos en `localStorage`.
+- Separa de forma limpia la sesión del usuario (`store_user`) y los artículos del carrito (`store_cart`), evitando conflictos entre scripts y asegurando que completar un pedido vacíe el carrito sin cerrar la sesión activa.
 
-- `login.html`: Nueva página para inicio de sesión  
-- `sesion.js`: Maneja la lógica de autenticación y gestión de sesiones  
-- Permite personalizar la experiencia del usuario y habilitar funcionalidades exclusivas  
+### 2. Autenticación de Usuarios (`login.html` y `sesion.js`)
+- **`login.html`**: Interfaz de acceso para usuarios registrados.
+- **`sesion.js`**: Gestiona la barra de estado de sesión en la cabecera y envía las credenciales mediante `POST` al endpoint `/api/login`, evitando exponer los datos de los usuarios en el navegador.
 
-### 2. Carrito de Compras Mejorado
+### 3. Carrito de Compras (`carrito.html`, `carrito.js` y `carritoempty.html`)
+- **`carrito.js`**: Controlador único encargado de añadir productos (mediante delegación de eventos), validar el stock disponible, actualizar cantidades, eliminar artículos y calcular subtotales en tiempo real.
+- **`carrito.html` / `carritoempty.html`**: Vistas para la gestión de la cesta y estado vacío.
 
-- `carrito.html`: Página rediseñada del carrito  
-- `carrito.js`: Nueva lógica para gestión dinámica del carrito  
-- `carritoempty.html`: Página específica para carrito vacío  
-- Permite añadir/eliminar productos, calcular totales y gestionar pedidos  
+### 4. Búsqueda en Tiempo Real (`search.js`)
+- Realiza peticiones asíncronas (`fetch`) con *debounce* al endpoint `/api/search?q=...` del servidor.
+- Filtra coincidencias por título del álbum o nombre del artista y muestra sugerencias desplegables con portada y enlace directo.
 
-### 3. Búsqueda de Productos
+### 5. Fichas de Producto Dinámicas (`producto.html` y `tienda.json`)
+- Sustituye las antiguas páginas estáticas individuales por una única plantilla dinámica que carga la información del disco desde `tienda.json` según el parámetro `?id=` de la URL.
 
-- `search.js`: Implementa funcionalidad de búsqueda en tiempo real  
-- Filtra productos según criterios del usuario  
+### 6. Proceso de Pedido (`pedido.html` y `pedido.js`)
+- Verifica que exista una sesión activa antes de permitir la compra, recupera los artículos desde `StoreState`, calcula el importe total y limpia el carrito tras confirmar el envío.
 
-### 4. Páginas Dinámicas
+## Estructura del Proyecto
 
-- `tienda.json`: Base de datos de productos que permite generación dinámica  
-- Elimina la necesidad de páginas HTML estáticas por producto  
-- Los productos ahora se generan desde una plantilla base poblada con datos JSON  
+### Front-end (Vistas y Estilos)
+- `index.html`: Catálogo principal con buscador integrado y acceso a productos.
+- `producto.html`: Plantilla dinámica de detalle de producto y *tracklist*.
+- `login.html`: Formulario de inicio de sesión.
+- `carrito.html`: Tabla interactiva de gestión del carrito.
+- `carritoempty.html`: Vista informativa de carrito vacío.
+- `pedido.html`: Formulario de envío y resumen final de compra.
+- `404.html`: Página personalizada para recursos no encontrados.
+- `style.css`: Hoja de estilos global.
+- `MEDIA/`: Recursos gráficos, portadas de álbumes e iconos.
 
-### 5. Proceso de Pedido
+### Lógica de Cliente (JavaScript)
+- `storage.js`: Capa de persistencia unificada sobre `localStorage`.
+- `sesion.js`: Autenticación y control de interfaz de usuario conectado.
+- `carrito.js`: Lógica de carrito, control de stock y cálculo de totales.
+- `search.js`: Buscador predictivo con *debounce*.
+- `pedido.js`: Validación de formulario y tramitación del pedido.
 
-- `pedido.html` y `pedido.js`: Nuevo flujo de compra completo  
-- Permite confirmación de pedido y generación de resumen  
-
-## Estructura del Proyecto Actualizada
-
-### Front-end
-
-- `index.html`: Página principal ahora con búsqueda y productos dinámicos  
-- `style.css`: Actualizado con nuevos estilos para las funcionalidades añadidas  
-- `MEDIA/`: Directorio que contiene recursos multimedia  
-- `login.html`: Página de autenticación  
-- `carrito.html`: Carrito de compras interactivo  
-- `carritoempty.html`: Vista para carrito vacío  
-- `pedido.html`: Finalización de compra  
-
-### Back-end
-
-- `tienda.js`: Servidor Node.js ampliado para manejar nuevas rutas y funcionalidades  
-- `tienda.json`: Base de datos de productos  
-- `sesion.js`: Gestión de usuarios y autenticación  
-
-### Lógica de la Aplicación
-
-- `carrito.js`: Gestión del carrito de compras  
-- `search.js`: Funcionalidad de búsqueda  
-- `pedido.js`: Procesamiento de pedidos  
-
-## Mejoras Técnicas Implementadas
-
-1. **Generación Dinámica de Contenido**:
-   - Los productos ya no requieren páginas HTML individuales (Producto1.html, Producto2.html, etc.)
-   - Se cargan dinámicamente desde `tienda.json`
-
-2. **Persistencia de Datos**:
-   - El carrito y las sesiones se mantienen durante la navegación
-   - Uso de cookies para una experiencia más fluida
-
-3. **Manejo de Errores**:
-   - `404.html`: Página de error mejorada
-   - Validación de formularios en login y pedido
-
-4. **Optimización de Código**:
-   - Reutilización de componentes
-   - Código más modular y mantenible
+### Back-end (Servidor y Datos)
+- `tienda.js`: Servidor HTTP nativo en Node.js que sirve archivos estáticos de forma segura y expone los endpoints `/api/login` y `/api/search`.
+- `tienda.json`: Base de datos en formato JSON con el catálogo de productos y credenciales de usuarios.
 
 ## Flujo de la Aplicación
 
-1. El usuario accede a la tienda (`index.html`)
-2. Puede:
-   - Buscar productos (`search.js`)
-   - Iniciar sesión (`login.html` y `sesion.js`)
-   - Añadir productos al carrito (`carrito.js`)
-   - Ver/editar el carrito (`carrito.html`)
-   - Completar un pedido (`pedido.html` y `pedido.js`)
-
+1. El usuario accede a la tienda (`http://localhost:8001`).
+2. Puede explorar el catálogo (`index.html`), utilizar el buscador (`search.js`) o consultar la ficha completa de cualquier vinilo (`producto.html`).
+3. Para añadir artículos al carrito (`carrito.js`), inicia sesión desde `login.html` (`sesion.js` -> `POST /api/login`).
+4. Gestiona las unidades de su compra en `carrito.html` y tramita el pedido en `pedido.html` (`pedido.js`), vaciándose el carrito al finalizar mientras mantiene su sesión abierta.
 
 ## Tecnologías Utilizadas
-- **Front-end**:
-  - HTML5
-  - CSS3
-- **Back-end**:
-  - Node.js
-  - Módulos nativos de Node.js (`http`, `fs`, `path`)
+- **Front-end**: HTML5, CSS3, JavaScript (ES6+, Fetch API, DOM Delegation, Web Storage API).
+- **Back-end**: Node.js (módulos nativos `http`, `fs`, `path` y `URL`).
 
+---
 
 # Manual de Usuario
-1. **Requisitos**:
-   - Node.js instalado en el sistema.
-   - Navegador web moderno.
 
-2. **Pasos para ejecutar el proyecto**:
-   - Clona el repositorio o descarga los archivos del proyecto.
-   - Abre una terminal en el directorio del proyecto.
-   - Ejecuta el siguiente comando para iniciar el servidor:
-     ```bash
-     node tienda.js
+## Requisitos
+- **Node.js** instalado en el sistema (v18 o superior recomendado).
+- Navegador web moderno.
+
+## Instalación y Ejecución
+1. Clona el repositorio o descarga los archivos del proyecto.
+2. Abre una terminal en la carpeta raíz del proyecto.
+3. Inicia el servidor ejecutando:
+   ```bash
+   node tienda.js
      ```
    - Abre un navegador y visita `http://localhost:8001` para acceder a la tienda.
    - Al ingresar a la tienda, los usuarios pueden:
