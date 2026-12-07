@@ -1,4 +1,4 @@
-# Práctica 2 — Vinyl Vibes (Tienda Online de Vinilos)
+ Vinyl Vibes (Tienda Online de Vinilos)
 
 ![Portada del Proyecto](https://github.com/dperezg2021/LTAW-Practicas/blob/main/P0/WIKI/PORTADA2.png)
 
